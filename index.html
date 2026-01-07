@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuliner - Restoran Italia Terbaik</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  
+  <script src="https://unpkg.com/feather-icons"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loading-screen">
+    <div class="loader">
+      <div class="pizza-slice"></div>
+      <p>Loading...</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="navbar-logo">
+      <span class="logo-icon">🍝</span>
+      Ku<span>liner</span>
+    </a>
+    
+    <div class="navbar-nav" id="navbar-nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">Tentang Kami</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#testimonials" class="nav-link">Testimoni</a>
+      <a href="#contact" class="nav-link">Kontak</a>
+    </div>
+
+    <div class="navbar-extra">
+      <a href="#" id="search-button" class="nav-icon">
+        <i data-feather="search"></i>
+      </a>
+      <a href="#" id="shopping-cart-button" class="nav-icon">
+        <i data-feather="shopping-cart"></i>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+      <a href="#" id="hamburger-menu" class="nav-icon">
+        <i data-feather="menu"></i>
+      </a>
+    </div>
+
+    <!-- Search Form -->
+    <div class="search-form" id="search-form">
+      <input type="search" id="search-box" placeholder="Cari menu favorit...">
+      <label for="search-box"><i data-feather="search"></i></label>
+    </div>
+
+    <!-- Shopping Cart -->
+    <div class="shopping-cart" id="shopping-cart">
+      <div class="cart-header">
+        <h3>Keranjang Belanja</h3>
+        <button class="close-cart" id="close-cart">
+          <i data-feather="x"></i>
+        </button>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <p class="empty-cart">Keranjang kosong</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <span class="total-price" id="total-price">Rp 0</span>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <span class="hero-badge">🔥 Hot Deals</span>
+        <h1 class="hero-title">
+          Nikmati <span>Kelezatan</span><br>
+          Kuliner
+        </h1>
+        <p class="hero-description">
+          Rasakan cita rasa Kuliner yang sesungguhnya dengan bahan-bahan premium dan resep turun temurun
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">
+            <span>Pesan Sekarang</span>
+            <i data-feather="arrow-right"></i>
+          </a>
+          <a href="#about" class="btn btn-secondary">
+            <span>Lihat Menu</span>
+          </a>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3 class="counter" data-target="500">0</h3>
+            <p>Pelanggan Puas</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="counter" data-target="50">0</h3>
+            <p>Menu Spesial</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="counter" data-target="15">0</h3>
+            <p>Tahun Pengalaman</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <i data-feather="chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tentang Kami</span>
+        <h2 class="section-title">
+          Cerita Di Balik <span>Kuliner</span>
+        </h2>
+      </div>
+
+      <div class="about-content">
+        <div class="about-image">
+          <div class="image-wrapper">
+            <img src="img/rekomendasi-restoran-top-di-kota-medan-menjelajahi-wisata-kuliner-1.jpg"Interior restoran mewah dengan pencahayaan hangat dan dekorasi klasik Italia">
+            <div class="experience-badge">
+              <h3>15+</h3>
+              <p>Tahun<br>Pengalaman</p>
+            </div>
+          </div>
+          <div class="floating-card">
+            <i data-feather="award"></i>
+            <div>
+              <h4>Best Restaurant 2024</h4>
+              <p>Italian Cuisine Award</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <h3>Mengapa Memilih Kuliner?</h3>
+          <p>
+            Sejak 2010, Kuliner telah menjadi destinasi favorit bagi pecinta Kuliner di Indonesia. 
+            Kami berkomitmen untuk menghadirkan pengalaman kuliner yang tak terlupakan dengan menggabungkan 
+            resep tradisional dan sentuhan modern.
+          </p>
+          <p>
+            Setiap hidangan kami dibuat dengan penuh cinta menggunakan bahan-bahan segar pilihan dan 
+            teknik memasak Tradisional yang telah diwariskan turun-temurun. Chef kami yang berpengalaman 
+            memastikan setiap piring yang disajikan memenuhi standar kualitas tertinggi.
+          </p>
+
+          <div class="features">
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i data-feather="check-circle"></i>
+              </div>
+              <div class="feature-text">
+                <h4>n Premium</h4>
+                <p>100% bahan segar dan berkualitas tinggi</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i data-feather="check-circle"></i>
+              </div>
+              <div class="feature-text">
+                <h4>Chef Berpengalaman</h4>
+                <p>Dipimpin oleh chef bersertifikat Indonesia</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i data-feather="check-circle"></i>
+              </div>
+              <div class="feature-text">
+                <h4>Suasana Nyaman</h4>
+                <p>Interior elegan dengan musik lembut</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#menu" class="btn btn-primary">
+            <span>Lihat Menu Kami</span>
+            <i data-feather="arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Menu Spesial</span>
+        <h2 class="section-title">
+          Menu <span>Favorit</span> Kami
+        </h2>
+        <p class="section-description">
+          Pilihan menu terbaik yang dibuat dengan resep rahasia dan bahan-bahan  pilihan
+        </p>
+      </div>
+
+      <!-- Menu Filter -->
+      <div class="menu-filter">
+        <button class="filter-btn active" data-filter="all">Semua Menu</button>
+        <button class="filter-btn" data-filter="pasta">Pasta</button>
+        <button class="filter-btn" data-filter="appetizer">Appetizer</button>
+        <button class="filter-btn" data-filter="main">Main Course</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menu-grid">
+        <div class="menu-card" data-category="pasta" data-aos="fade-up">
+          <div class="menu-card-image">
+            <img src="img/menu/kuliner1.jpg" alt="Spaghetti carbonara dengan bacon renyah saus krim dan keju parmesan">
+            <span class="menu-badge popular">Popular</span>
+            <button class="quick-view" data-menu="carbonara">
+              <i data-feather="eye"></i>
+            </button>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-rating">
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <span>(4.9)</span>
+            </div>
+            <h3>Sate kambing</h3>
+            <div class="menu-footer">
+              <div class="menu-price">
+                <span class="current-price">Rp 20.00</span>
+                <span class="old-price">Rp 25.000</span>
+              </div>
+              <button class="add-to-cart" data-name="Spaghetti Carbonara" data-price="20000" data-image="https://placehold.co/100x100?text=Carbonara">
+                <i data-feather="shopping-cart"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pasta" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-card-image">
+            <img src="img/menu/kuliner2.jpg" alt="Fettuccine alfredo dengan saus parmesan kaya dan rempah segar">
+            <span class="menu-badge new">New</span>
+            <button class="quick-view" data-menu="alfredo">
+              <i data-feather="eye"></i>
+            </button>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-rating">
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star"></i>
+              <span>(4.7)</span>
+            </div>
+            <h3>Bebek Sungkem</h3>
+            <div class="menu-footer">
+              <div class="menu-price">
+                <span class="current-price">Rp 25.000</span>
+              </div>
+              <button class="add-to-cart" data-name="Fettuccine Alfredo" data-price="25000" data-image="https://placehold.co/100x100?text=Alfredo">
+                <i data-feather="shopping-cart"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pasta" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-card-image">
+            <img src="img/menu/kuliner3.jpg" alt="Penne arrabbiata pedas dengan saus tomat cabai merah dan basil segar">
+            <span class="menu-badge spicy">Pedas</span>
+            <button class="quick-view" data-menu="arrabbiata">
+              <i data-feather="eye"></i>
+            </button>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-rating">
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <span>(4.8)</span>
+            </div>
+            <h3>Bakso Daging</h3>
+            <div class="menu-footer">
+              <div class="menu-price">
+                <span class="current-price">Rp 20.000</span>
+              </div>
+              <button class="add-to-cart" data-name="Penne Arrabbiata" data-price="20000" data-image="https://placehold.co/100x100?text=Arrabbiata">
+                <i data-feather="shopping-cart"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="main" data-aos="fade-up">
+          <div class="menu-card-image">
+            <img src="img/menu/kuliner4.jpg" alt="Lasagna bolognese berlapis dengan saus daging kaya bechamel dan keju meleleh">
+            <span class="menu-badge chef-special">Chef's Special</span>
+            <button class="quick-view" data-menu="lasagna">
+              <i data-feather="eye"></i>
+            </button>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-rating">
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <span>(5.0)</span>
+            </div>
+            <h3>Martabak Telor
+            <div class="menu-footer">
+              <div class="menu-price">
+                <span class="current-price">Rp 15.000</span>
+              </div>
+              <button class="add-to-cart" data-name="Lasagna Bolognese" data-price="15000" data-image="https://placehold.co/100x100?text=Lasagna">
+                <i data-feather="shopping-cart"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pasta" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-card-image">
+            <img src="img/menu/kuliner5.jpg" alt="Linguine pesto segar dengan basil kacang pinus parmesan dan minyak zaitun">
+            <span class="menu-badge popular">Popular</span>
+            <button class="quick-view" data-menu="pesto">
+              <i data-feather="eye"></i>
+            </button>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-rating">
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star"></i>
+              <span>(4.6)</span>
+            </div>
+            <h3>Kepiting Cumi</h3>
+            <div class="menu-footer">
+              <div class="menu-price">
+                <span class="current-price">Rp 35.000</span>
+              </div>
+              <button class="add-to-cart" data-name="Pesto Linguine" data-price="35000" data-image="https://placehold.co/100x100?text=Pesto">
+                <i data-feather="shopping-cart"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="appetizer" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-card-image">
+            <img src="img/menu/kuliner6.jpg" alt="Garlic bread renyah dan bruschetta segar dengan tomat basil dan minyak zaitun">
+            <button class="quick-view" data-menu="garlic">
+              <i data-feather="eye"></i>
+            </button>
+          </div>
+          <div class="menu-card-content">
+            <div class="menu-rating">
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <i data-feather="star" class="star-filled"></i>
+              <span>(4.9)</span>
+            </div>
+            <h3>Ikan Kerapu</h3>
+            <div class="menu-footer">
+              <div class="menu-price">
+                <span class="current-price">Rp 35.000</span>
+              </div>
+              <button class="add-to-cart" data-name="Garlic Bread & Bruschetta" data-price="35000" data-image="https://placehold.co/100x100?text=Garlic+Bread">
+                <i data-feather="shopping-cart"></i>
+                <span>Tambah</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hubungi Kami</span>
+        <h2 class="section-title">
+          Reservasi & <span>Kontak</span>
+        </h2>
+        <p class="section-description">
+          Hubungi kami untuk reservasi, pertanyaan, atau feedback
+        </p>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Informasi Kontak</h3>
+          <div class="info-item">
+            <div class="info-icon">
+              <i data-feather="map-pin"></i>
+            </div>
+            <div class="info-text">
+              <h4>Alamat</h4>
+              <p>Jl. Kuliner Raya No. 123<br>Jakarta Selatan, 12345</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <i data-feather="phone"></i>
+            </div>
+            <div class="info-text">
+              <h4>Telepon</h4>
+              <p>+62 812-3456-7890<br>+62 21-1234-5678</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <i data-feather="mail"></i>
+            </div>
+            <div class="info-text">
+              <h4>Email</h4>
+              <p>info@kuliner.com<br>reservation@kuliner.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <i data-feather="clock"></i>
+            </div>
+            <div class="info-text">
+              <h4>Jam Buka</h4>
+              <p>Senin - Jumat: 10:00 - 22:00<br>Sabtu - Minggu: 09:00 - 23:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">
+                <i data-feather="user"></i>
+                Nama Lengkap
+              </label>
+              <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="email">
+                <i data-feather="mail"></i>
+                Email
+              </label>
+              <input type="email" id="email" placeholder="Masukkan email Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">
+                <i data-feather="phone"></i>
+                No. Telepon
+              </label>
+              <input type="tel" id="phone" placeholder="Masukkan nomor telepon" required>
+            </div>
+            <div class="form-group">
+              <label for="message">
+                <i data-feather="message-circle"></i>
+                Pesan
+              </label>
+              <textarea id="message" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Kirim Pesan</span>
+              <i data-feather="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="map-wrapper">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.8195613!3d-6.2087634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d2e764b12d%3A0x3d2ad6e1e0e9bcc8!2sMonumen%20Nasional!5e0!3m2!1sen!2sid!4v1234567890"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="map">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <a href="#" class="footer-logo">
+            <span class="logo-icon">🍝</span>
+            Ku<span>liner</span>
+          </a>
+          <p>
+            Menghadirkan cita rasa kuliner dengan bahan premium dan resep tradisional 
+            yang telah diwariskan turun-temurun.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link">
+              <i data-feather="instagram"></i>
+            </a>
+            <a href="#" class="social-link">
+              <i data-feather="facebook"></i>
+            </a>
+            <a href="#" class="social-link">
+              <i data-feather="twitter"></i>
+            </a>
+            <a href="#" class="social-link">
+              <i data-feather="youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Tentang Kami</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#">Reservasi</a></li>
+            <li><a href="#">Catering</a></li>
+            <li><a href="#">Private Event</a></li>
+            <li><a href="#">Delivery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Dapatkan promo dan update menu terbaru</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Email Anda">
+            <button type="submit">
+              <i data-feather="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Kuliner Restaurant. Dibuat dengan ❤️ oleh <a href="#">Raid Mulyadi</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scroll-top">
+    <i data-feather="arrow-up"></i>
+  </button>
+
+  <!-- Menu Detail Modal -->
+  <div class="modal" id="menu-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">
+        <i data-feather="x"></i>
+      </button>
+      <div class="modal-body">
+        <div class="modal-image">
+          <img src="/placeholder.svg" alt="" id="modal-img">
+        </div>
+        <div class="modal-info">
+          <div class="modal-rating">
+            <i data-feather="star" class="star-filled"></i>
+            <i data-feather="star" class="star-filled"></i>
+            <i data-feather="star" class="star-filled"></i>
+            <i data-feather="star" class="star-filled"></i>
+            <i data-feather="star" class="star-filled"></i>
+            <span>(5.0)</span>
+          </div>
+          <h2 id="modal-title">Menu Name</h2>
+          <p id="modal-description">Menu description</p>
+          <div class="modal-details">
+            <div class="detail-item">
+              <i data-feather="clock"></i>
+              <span>15-20 menit</span>
+            </div>
+            <div class="detail-item">
+              <i data-feather="users"></i>
+              <span>1-2 porsi</span>
+            </div>
+            <div class="detail-item">
+              <i data-feather="zap"></i>
+              <span>450 kalori</span>
+            </div>
+          </div>
+          <div class="modal-price" id="modal-price">Rp 0</div>
+          <button class="btn btn-primary btn-full" id="modal-add-to-cart">
+            <i data-feather="shopping-cart"></i>
+            <span>Tambah ke Keranjang</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Feather Icons -->
+  <script>
+    feather.replace();
+  </script>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
